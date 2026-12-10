@@ -1,0 +1,10 @@
+reading_id,robot,battery_pct,motor_temp_c,distance_m,speed_mps,status
+1,Rover-1,98.0,31.2,0.0,0.0,idle
+2, rover-1,95.5,33.0,12.9,1.2,MOVING
+3,Rover-2,,35.4,25.1,1.5,moving
+4,ROVER-2,88.0,,33.0,,moving 
+5,Rover-1,90.0,36.1,,1.1,
+6,Rover-2,81.5,38.7,51.6,1.4,rotating
+7,,79.0,40.2,60.2,1.6,moving
+8,Rover-1,,37.5,71.4,1.3,Idle
+8,Rover-1,,37.5,71.4,1.3,Idle
